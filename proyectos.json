@@ -1,0 +1,166 @@
+{
+  "actualizado": {"es": "15 de noviembre de 2026", "en": "November 15, 2026", "pt": "15 de novembro de 2026"},
+  "proyectos": [
+    {
+      "seccion": "principal", "nombre": "Real Racing 3 v14.0.1", "origen": "android", "estado": "vita", "fase": 4,
+      "grande": "60",
+      "unidad": {"es": "FPS con el perfil PS Vita · 33 con MSAA 4x", "en": "FPS with the PS Vita profile · 33 with 4x MSAA", "pt": "FPS com o perfil PS Vita · 33 com MSAA 4x"},
+      "puntos": {
+        "es": ["Línea de trazada y daños visibles en los coches: probados y funcionando.", "Nuevo: nombre del piloto propio desde el configurador, en 10 idiomas.", "Build nueva con más memoria para Monza con los F1 2024."],
+        "en": ["Racing line and visible car damage: tested and working.", "New: set your own driver name from the configurator, in 10 languages.", "New build with more memory for Monza with the 2024 F1 cars."],
+        "pt": ["Linha de corrida e danos visíveis nos carros: testados e funcionando.", "Novo: nome do piloto próprio no configurador, em 10 idiomas.", "Build nova com mais memória para Monza com os F1 2024."]
+      },
+      "siguiente": {"es": "Siguiente: probar esa build en la consola.", "en": "Next: test that build on the console.", "pt": "Próximo: testar essa build no console."},
+      "fase_texto": {"es": "Optimizando · beta privada", "en": "Optimizing · private beta", "pt": "Otimizando · beta privada"}
+    },
+    {
+      "seccion": "principal", "nombre": "MX vs. ATV Unleashed", "origen": "pc", "estado": "vita", "fase": 4,
+      "grande": "30",
+      "unidad": {"es": "FPS en Supercross · 25-30 en Nacionales", "en": "FPS in Supercross · 25-30 in Nationals", "pt": "FPS no Supercross · 25-30 nos Nacionais"},
+      "puntos": {
+        "es": ["Supercross completa a ~29,4 de media y sin tirones.", "Todas las motos desbloqueadas.", "Nacionales con todo el decorado, sin recortes."],
+        "en": ["A full Supercross race averages ~29.4 with no stutter.", "All bikes unlocked.", "Nationals keep all the scenery, nothing cut."],
+        "pt": ["Supercross completa a ~29,4 de média e sem travadas.", "Todas as motos desbloqueadas.", "Nacionais com todo o cenário, sem cortes."]
+      },
+      "siguiente": {"es": "Siguiente: 30 FPS estables en todos los tramos.", "en": "Next: a steady 30 FPS on every section.", "pt": "Próximo: 30 FPS estáveis em todos os trechos."},
+      "fase_texto": {"es": "Optimizando", "en": "Optimizing", "pt": "Otimizando"}
+    },
+    {
+      "seccion": "principal", "nombre": "Real Racing 2", "origen": "android", "estado": "publicado", "fase": 5,
+      "grande": "Online",
+      "unidad": {"es": "servidor propio · 19 jugadores distintos", "en": "own server · 19 different players", "pt": "servidor próprio · 19 jogadores diferentes"},
+      "puntos": {
+        "es": ["Betas públicas en GitHub: 2.0.1 para todos y 2.1.0.", "Multijugador propio: servidor en un VPS, mapamundi y salas automáticas.", "Beta 2.1.1 lista y limpia, sin probar en la consola."],
+        "en": ["Public betas on GitHub: 2.0.1 for everyone and 2.1.0.", "Custom multiplayer: server on a VPS, world map and automatic lobbies.", "Beta 2.1.1 is ready and cleaned up, not yet tested on the console."],
+        "pt": ["Betas públicas no GitHub: 2.0.1 para todos e 2.1.0.", "Multijogador próprio: servidor em um VPS, mapa-múndi e salas automáticas.", "Beta 2.1.1 pronta e limpa, ainda sem testar no console."]
+      },
+      "siguiente": {"es": "Siguiente: probar la 2.1.1 y publicarla.", "en": "Next: test 2.1.1 and release it.", "pt": "Próximo: testar a 2.1.1 e publicá-la."},
+      "fase_texto": {"es": "Publicado · beta", "en": "Released · beta", "pt": "Publicado · beta"}
+    },
+    {
+      "seccion": "principal", "nombre": "Hogs of War", "origen": "pc", "estado": "vita", "fase": 4,
+      "grande": "25",
+      "unidad": {"es": "FPS: el máximo del juego original", "en": "FPS: the original game's maximum", "pt": "FPS: o máximo do jogo original"},
+      "puntos": {
+        "es": ["Llega al menú y se juegan partidas completas.", "Corre a 25 FPS, el tope del propio juego: no puede ir más rápido.", "Sonido, música, minimapa y barra de potencia funcionando."],
+        "en": ["Reaches the menu and full matches are playable.", "Runs at 25 FPS, the game's own cap: it can't go any faster.", "Sound, music, minimap and power bar working."],
+        "pt": ["Chega ao menu e dá para jogar partidas completas.", "Roda a 25 FPS, o limite do próprio jogo: não pode ir mais rápido.", "Som, música, minimapa e barra de força funcionando."]
+      },
+      "siguiente": {"es": "Siguiente: pulir los últimos detalles del HUD.", "en": "Next: polish the last HUD details.", "pt": "Próximo: polir os últimos detalhes do HUD."},
+      "fase_texto": {"es": "Puliendo", "en": "Polishing", "pt": "Polindo"}
+    },
+    {
+      "seccion": "principal", "nombre": "Colin McRae Rally 2.0", "origen": "pc", "estado": "vita", "fase": 4,
+      "grande": "28-43",
+      "unidad": {"es": "FPS en carrera según el tramo (empezó en 7)", "en": "FPS in races depending on the stage (started at 7)", "pt": "FPS na corrida conforme o trecho (começou em 7)"},
+      "puntos": {
+        "es": ["Corre con imagen y música; los vídeos ya empiezan a abrirse.", "De 654 a ~174 envíos a la GPU por cuadro juntando objetos.", "Eboot 26: los vértices ya no se copian en cada cuadro."],
+        "en": ["Runs with graphics and music; videos are starting to open.", "From 654 down to ~174 GPU submissions per frame by batching objects.", "Eboot 26: vertices are no longer copied every frame."],
+        "pt": ["Roda com imagem e música; os vídeos já começam a abrir.", "De 654 para ~174 envios à GPU por quadro juntando objetos.", "Eboot 26: os vértices não são mais copiados a cada quadro."]
+      },
+      "siguiente": {"es": "Siguiente: medirlo en la Vita y completar los mandos.", "en": "Next: measure it on the Vita and finish the controls.", "pt": "Próximo: medir no Vita e completar os controles."},
+      "fase_texto": {"es": "Optimizando", "en": "Optimizing", "pt": "Otimizando"}
+    },
+    {
+      "seccion": "principal", "nombre": "Shadowgun: DeadZone", "origen": "android", "estado": "vita", "fase": 4,
+      "grande": "4 vs 4",
+      "unidad": {"es": "online revivido · ~30 FPS", "en": "online revived · ~30 FPS", "pt": "online revivido · ~30 FPS"},
+      "puntos": {
+        "es": ["Sus servidores cerraron en 2019: lobby, matchmaking y partida propios en un VPS.", "Bots que se mueven por el mapa, aliados de verdad y enemigos que llegan de frente."],
+        "en": ["Its servers shut down in 2019: custom lobby, matchmaking and match servers on a VPS.", "Bots that move around the map, real teammates and enemies that come at you head-on."],
+        "pt": ["Os servidores fecharam em 2019: lobby, matchmaking e partida próprios em um VPS.", "Bots que se movem pelo mapa, aliados de verdade e inimigos que chegam pela frente."]
+      },
+      "siguiente": {"es": "Siguiente: subir los FPS (los personajes son lo más caro).", "en": "Next: raise the FPS (characters are the most expensive part).", "pt": "Próximo: aumentar os FPS (os personagens são o mais pesado)."},
+      "fase_texto": {"es": "Optimizando", "en": "Optimizing", "pt": "Otimizando"}
+    },
+    {
+      "seccion": "desarrollo", "nombre": {"es": "Call of Duty 4: campaña", "en": "Call of Duty 4: campaign", "pt": "Call of Duty 4: campanha"}, "origen": "fuente", "estado": "desarrollo",
+      "grande": "Killhouse",
+      "unidad": {"es": "carga entera y entra en partida", "en": "loads fully and goes in-game", "pt": "carrega inteira e entra na partida"},
+      "puntos": {
+        "es": ["La campaña para un jugador, no el multijugador.", "Menú con el soldado y el logo bien."],
+        "en": ["The single-player campaign, not multiplayer.", "Menu shows the soldier and logo correctly."],
+        "pt": ["A campanha para um jogador, não o multijogador.", "Menu com o soldado e o logo certos."]
+      },
+      "siguiente": {"es": "Siguiente: que no se quede sin memoria con los efectos.", "en": "Next: stop it running out of memory on effects.", "pt": "Próximo: evitar que fique sem memória com os efeitos."},
+      "credito": {"es": "Basado en KisakCOD y en cod4-vita de JarvisUltronSlop (GPL-3.0)", "en": "Based on KisakCOD and JarvisUltronSlop's cod4-vita (GPL-3.0)", "pt": "Baseado no KisakCOD e no cod4-vita de JarvisUltronSlop (GPL-3.0)"}
+    },
+    {
+      "seccion": "desarrollo", "nombre": "Worms Ultimate Mayhem", "origen": "pc", "estado": "desarrollo",
+      "grande": {"es": "Jugable", "en": "Playable", "pt": "Jogável"},
+      "unidad": {"es": "en el PC desde el C traducido", "en": "on PC from the translated C code", "pt": "no PC a partir do C traduzido"},
+      "puntos": {
+        "es": ["En la Vita arranca a 4-7 FPS; falta parte de la imagen.", "Mando de la Vita como uno de Xbox 360."],
+        "en": ["On the Vita it boots at 4-7 FPS; part of the image is missing.", "Vita controls mapped as an Xbox 360 pad."],
+        "pt": ["No Vita inicia a 4-7 FPS; falta parte da imagem.", "Controles do Vita como um de Xbox 360."]
+      },
+      "siguiente": {"es": "Siguiente: la imagen completa en la consola.", "en": "Next: the full image on the console.", "pt": "Próximo: a imagem completa no console."}
+    },
+    {
+      "seccion": "desarrollo", "nombre": "Tomb Raider: Legend", "origen": "pc", "estado": "desarrollo",
+      "grande": {"es": "10.396", "en": "10,396", "pt": "10.396"},
+      "unidad": {"es": "funciones traducidas a C", "en": "functions translated to C", "pt": "funções traduzidas para C"},
+      "puntos": {
+        "es": ["Empezó el 15/11 y ya compila entero en el PC.", "Aprovecha lo aprendido en Underworld."],
+        "en": ["Started on Nov 15 and already compiles fully on PC.", "Builds on what we learned from Underworld."],
+        "pt": ["Começou em 15/11 e já compila inteiro no PC.", "Aproveita o que aprendemos com o Underworld."]
+      },
+      "siguiente": {"es": "Siguiente: menú en el PC y primer eboot para medir FPS.", "en": "Next: menu on PC and a first eboot to measure FPS.", "pt": "Próximo: menu no PC e primeiro eboot para medir FPS."}
+    },
+    {
+      "seccion": "desarrollo", "nombre": "Euro Truck Simulator", "origen": "pc", "estado": "desarrollo",
+      "grande": {"es": "Menú", "en": "Menu", "pt": "Menu"},
+      "unidad": {"es": "ya llega en la Vita", "en": "already reached on the Vita", "pt": "já chega no Vita"},
+      "puntos": {
+        "es": ["Recompilador nuevo, hecho desde cero para este juego.", "Falta arreglar el camión del menú (geometría y luces)."],
+        "en": ["A new recompiler, built from scratch for this game.", "The menu truck still needs fixing (geometry and lights)."],
+        "pt": ["Recompilador novo, feito do zero para este jogo.", "Falta arrumar o caminhão do menu (geometria e luzes)."]
+      },
+      "siguiente": {"es": "Siguiente: entrar en la partida.", "en": "Next: get in-game.", "pt": "Próximo: entrar na partida."}
+    },
+    {
+      "seccion": "pausa", "nombre": "MX vs. ATV Reflex", "origen": "pc", "estado": "pausa",
+      "grande": {"es": "Menús 3D", "en": "3D menus", "pt": "Menus 3D"},
+      "unidad": {"es": "ya en la Vita", "en": "already on the Vita", "pt": "já no Vita"},
+      "puntos": {
+        "es": ["Se juega en el PC; en la Vita llega al menú «My Ride»."],
+        "en": ["Playable on PC; on the Vita it reaches the “My Ride” menu."],
+        "pt": ["Jogável no PC; no Vita chega ao menu “My Ride”."]
+      },
+      "siguiente": {"es": "Pendiente: shaders de la moto y el piloto.", "en": "Pending: bike and rider shaders.", "pt": "Pendente: shaders da moto e do piloto."}
+    },
+    {
+      "seccion": "pausa", "nombre": "PURE", "origen": "pc", "estado": "pausa",
+      "grande": "11-15",
+      "unidad": {"es": "FPS en carrera", "en": "FPS in races", "pt": "FPS na corrida"},
+      "puntos": {
+        "es": ["La carrera corre, con el piloto animado."],
+        "en": ["Races run, with the rider animated."],
+        "pt": ["A corrida roda, com o piloto animado."]
+      },
+      "siguiente": {"es": "El límite es la GPU; faltan los trucos.", "en": "The GPU is the limit; tricks are still missing.", "pt": "O limite é a GPU; faltam as manobras."}
+    },
+    {
+      "seccion": "pausa", "nombre": "Guitar Hero III", "origen": "ps2", "estado": "pausa",
+      "grande": {"es": "8,3×", "en": "8.3×", "pt": "8,3×"},
+      "unidad": {"es": "más rápido que el intérprete", "en": "faster than the interpreter", "pt": "mais rápido que o interpretador"},
+      "puntos": {
+        "es": ["Llega a la partida: diapasón, notas y banda."],
+        "en": ["Gets in-game: fretboard, notes and band."],
+        "pt": ["Chega à partida: braço da guitarra, notas e banda."]
+      },
+      "siguiente": {"es": "Pendiente: el dibujo se para hacia el cuadro 4700.", "en": "Pending: rendering stops around frame 4700.", "pt": "Pendente: o desenho para por volta do quadro 4700."}
+    },
+    {
+      "seccion": "pausa", "nombre": "Tomb Raider: Underworld", "origen": "pc", "estado": "pausa",
+      "grande": "121",
+      "unidad": {"es": "eboots probados en la consola", "en": "eboots tested on the console", "pt": "eboots testados no console"},
+      "puntos": {
+        "es": ["Menús a 21-30 FPS, pero los niveles van a 2-3 FPS."],
+        "en": ["Menus run at 21-30 FPS, but levels run at 2-3 FPS."],
+        "pt": ["Menus a 21-30 FPS, mas os níveis rodam a 2-3 FPS."]
+      },
+      "siguiente": {"es": "Lo aprendido se usa en Tomb Raider: Legend.", "en": "What we learned goes into Tomb Raider: Legend.", "pt": "O aprendizado vai para o Tomb Raider: Legend."}
+    }
+  ]
+}
