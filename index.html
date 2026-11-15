@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Estado de los ports y recompilaciones de juegos a PS Vita de CHUTA7X.">
 <meta property="og:title" content="Ports a PS Vita">
-<meta property="og:description" content="Dónde va cada proyecto: Real Racing, MX vs. ATV, Hogs of War, Colin McRae, DeadZone y más.">
+<meta property="og:description" content="Dónde va cada proyecto: Real Racing, MX vs. ATV, Hogs of War, Colin McRae, DeadZone, Worms, Tomb Raider, Euro Truck Simulator y más.">
 <title>Ports a PS Vita</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,17 +120,27 @@ footer a { color: var(--accent); }
 </style>
 </head>
 <body>
+<style>
+:root { --pause: #8792aa; }
+.s-pause { color: var(--pause); }
+.tag {
+  display: inline-block; font-family: var(--f-mono); font-size: 11px; letter-spacing: .04em;
+  padding: 2px 7px; border-radius: 4px; background: var(--panel-2); color: var(--fg); margin-top: 4px;
+}
+.tag.and { color: var(--ok); } .tag.pc { color: var(--accent); } .tag.ps2 { color: var(--wait); } .tag.src { color: var(--pub); }
+.card.paused { opacity: .78; }
+</style>
 <div class="wrap">
   <header>
     <div>
-      <div class="eyebrow">Devblog · 12 de noviembre de 2026</div>
+      <div class="eyebrow">Devblog · actualizado el 15 de noviembre de 2026</div>
       <h1>Ports a PS Vita: dónde va cada proyecto</h1>
     </div>
     <div class="legend" aria-label="Leyenda de estados">
       <span class="s-ok"><i class="dot"></i><span style="color:var(--muted)">Corre en la Vita</span></span>
       <span class="s-pub"><i class="dot"></i><span style="color:var(--muted)">Publicado</span></span>
-      <span class="s-wait"><i class="dot"></i><span style="color:var(--muted)">Esperando prueba</span></span>
       <span class="s-dev"><i class="dot"></i><span style="color:var(--muted)">En desarrollo</span></span>
+      <span class="s-pause"><i class="dot"></i><span style="color:var(--muted)">En pausa</span></span>
     </div>
   </header>
 
@@ -138,15 +148,15 @@ footer a { color: var(--accent); }
 
     <article class="card">
       <div class="top">
-        <div><div class="pos">01</div><div class="name">Real Racing 3 v14.0.1</div><div class="route"><b>Android</b> → Vita · cargador de .so</div></div>
+        <div><div class="pos">01</div><div class="name">Real Racing 3 v14.0.1</div><span class="tag and">Port directo de Android</span></div>
         <span class="pill s-ok">En la Vita</span>
       </div>
       <div class="stat"><span class="big">60</span><span class="unit">FPS con el perfil PS Vita · 33 con MSAA 4x</span></div>
       <ul>
         <li>Línea de trazada y daños visibles en los coches: probados y funcionando.</li>
-        <li>Eboot guardado a 59,9 FPS en Suzuka.</li>
-        <li>Beta tester nueva compilada, sin símbolos.</li>
-        <li class="next">Siguiente: probar la beta en la consola.</li>
+        <li>Nuevo: nombre del piloto propio desde el configurador, en 10 idiomas.</li>
+        <li>Build nueva con más memoria para Monza con los F1 2024.</li>
+        <li class="next">Siguiente: probar esa build en la consola.</li>
       </ul>
       <div class="track"><div class="steps"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
         <div class="steplabel"><span>Fase</span><b>Optimizando · beta privada</b></div></div>
@@ -154,14 +164,14 @@ footer a { color: var(--accent); }
 
     <article class="card">
       <div class="top">
-        <div><div class="pos">02</div><div class="name">MX vs. ATV Unleashed</div><div class="route"><b>PC</b> x86 → C → ARM · recompilación</div></div>
+        <div><div class="pos">02</div><div class="name">MX vs. ATV Unleashed</div><span class="tag pc">Recompilación de PC</span></div>
         <span class="pill s-ok">En la Vita</span>
       </div>
-      <div class="stat"><span class="big">30</span><span class="unit">FPS en casi todas las carreras</span></div>
+      <div class="stat"><span class="big">30</span><span class="unit">FPS en Supercross · 25-30 en Nacionales</span></div>
       <ul>
-        <li>Supercross completa a ~29,4 de media y sin tirones; Nacionales a 28-30.</li>
+        <li>Supercross completa a ~29,4 de media y sin tirones.</li>
         <li>Todas las motos desbloqueadas.</li>
-        <li>Eboot 61 subido: menos copias de búferes en los mapas grandes.</li>
+        <li>Nacionales con todo el decorado, sin recortes.</li>
         <li class="next">Siguiente: 30 FPS estables en todos los tramos.</li>
       </ul>
       <div class="track"><div class="steps"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
@@ -170,7 +180,7 @@ footer a { color: var(--accent); }
 
     <article class="card">
       <div class="top">
-        <div><div class="pos">03</div><div class="name">Real Racing 2</div><div class="route"><b>Android</b> → Vita · cargador de .so</div></div>
+        <div><div class="pos">03</div><div class="name">Real Racing 2</div><span class="tag and">Port directo de Android</span></div>
         <span class="pill s-pub">Publicado</span>
       </div>
       <div class="stat"><span class="big">Online</span><span class="unit">servidor propio · 19 jugadores distintos</span></div>
@@ -186,30 +196,31 @@ footer a { color: var(--accent); }
 
     <article class="card">
       <div class="top">
-        <div><div class="pos">04</div><div class="name">Hogs of War</div><div class="route"><b>PC</b> x86 → C → ARM · recompilación</div></div>
-        <span class="pill s-wait">Esperando prueba</span>
+        <div><div class="pos">04</div><div class="name">Hogs of War</div><span class="tag pc">Recompilación de PC</span></div>
+        <span class="pill s-ok">En la Vita</span>
       </div>
-      <div class="stat"><span class="big">1 día</span><span class="unit">de crear el proyecto a correr en la Vita</span></div>
+      <div class="stat"><span class="big">25</span><span class="unit">FPS: el máximo del juego original</span></div>
       <ul>
-        <li>Se juega la misión a ~25 FPS, con fallos gráficos.</li>
-        <li>Sonido y música funcionando.</li>
-        <li>Eboot 2: menú más rápido (antes iba a 4 FPS) y capturas automáticas.</li>
-        <li class="next">Siguiente: arreglar los fallos gráficos de la misión.</li>
+        <li>Llega al menú y se juegan partidas completas.</li>
+        <li>Corre a 25 FPS, el tope del propio juego: no puede ir más rápido.</li>
+        <li>Sonido, música, minimapa y barra de potencia funcionando.</li>
+        <li class="next">Siguiente: pulir los últimos detalles del HUD.</li>
       </ul>
-      <div class="track"><div class="steps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
-        <div class="steplabel"><span>Fase</span><b>Jugable</b></div></div>
+      <div class="track"><div class="steps"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+        <div class="steplabel"><span>Fase</span><b>Puliendo</b></div></div>
     </article>
 
     <article class="card">
       <div class="top">
-        <div><div class="pos">05</div><div class="name">Colin McRae Rally 2.0</div><div class="route"><b>PC</b> x86 → C → ARM · recompilación</div></div>
+        <div><div class="pos">05</div><div class="name">Colin McRae Rally 2.0</div><span class="tag pc">Recompilación de PC</span></div>
         <span class="pill s-ok">En la Vita</span>
       </div>
-      <div class="stat"><span class="big">7 → 31</span><span class="unit">FPS en carrera · menús a 54-60</span></div>
+      <div class="stat"><span class="big">28-43</span><span class="unit">FPS en carrera según el tramo (empezó en 7)</span></div>
       <ul>
-        <li>Corre con imagen y música.</li>
-        <li>Eboot 25: objetos juntados, de 654 a ~170 envíos a la GPU por cuadro (medido en el PC).</li>
-        <li class="next">Pendiente: medirlo en la Vita, los vídeos y los mandos completos.</li>
+        <li>Corre con imagen y música; los vídeos ya empiezan a abrirse.</li>
+        <li>De 654 a ~174 envíos a la GPU por cuadro juntando objetos.</li>
+        <li>Eboot 26: los vértices ya no se copian en cada cuadro.</li>
+        <li class="next">Siguiente: medirlo en la Vita y completar los mandos.</li>
       </ul>
       <div class="track"><div class="steps"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
         <div class="steplabel"><span>Fase</span><b>Optimizando</b></div></div>
@@ -217,7 +228,7 @@ footer a { color: var(--accent); }
 
     <article class="card">
       <div class="top">
-        <div><div class="pos">06</div><div class="name">Shadowgun: DeadZone</div><div class="route"><b>Android</b> Unity 5.4 + IL2CPP → Vita</div></div>
+        <div><div class="pos">06</div><div class="name">Shadowgun: DeadZone</div><span class="tag and">Port directo de Android</span></div>
         <span class="pill s-ok">En la Vita</span>
       </div>
       <div class="stat"><span class="big">4 vs 4</span><span class="unit">online revivido · ~30 FPS</span></div>
@@ -231,59 +242,111 @@ footer a { color: var(--accent); }
     </article>
   </section>
 
-  <h2>Otros proyectos</h2>
-  <section class="grid small" aria-label="Otros proyectos">
+  <h2>En desarrollo</h2>
+  <section class="grid small" aria-label="Proyectos en desarrollo">
 
     <article class="card">
       <div class="top">
-        <div><div class="name">Call of Duty 4 MP</div><div class="route">Mejora de un port de la comunidad</div></div>
+        <div><div class="name">Call of Duty 4: campaña</div><span class="tag src">Port de PC · código KisakCOD</span></div>
         <span class="pill s-dev">En desarrollo</span>
       </div>
-      <div class="stat"><span class="big">~20</span><span class="unit">FPS en partida (menú a 4)</span></div>
+      <div class="stat"><span class="big">Killhouse</span><span class="unit">carga entera y entra en partida</span></div>
       <ul>
-        <li>Diagnóstico: el mundo baja a 432×244 y el menú se atasca al mostrar cada cuadro.</li>
-        <li>Ya compila en Linux con un VPK propio; primera prueba hecha.</li>
-        <li class="next">Siguiente: menús más rápidos y mejor imagen.</li>
+        <li>La campaña para un jugador, no el multijugador.</li>
+        <li>Menú con el soldado y el logo bien.</li>
+        <li class="next">Siguiente: que no se quede sin memoria con los efectos.</li>
       </ul>
-      <div class="credit">Base: KisakCOD / cod4-vita (GPL-3.0)</div>
+      <div class="credit">Basado en KisakCOD y en cod4-vita de JarvisUltronSlop (GPL-3.0)</div>
     </article>
 
     <article class="card">
       <div class="top">
-        <div><div class="name">Guitar Hero III</div><div class="route"><b>PS2</b> MIPS → C · recompilación</div></div>
-        <span class="pill s-wait">Esperando prueba</span>
+        <div><div class="name">Worms Ultimate Mayhem</div><span class="tag pc">Recompilación de PC</span></div>
+        <span class="pill s-dev">En desarrollo</span>
       </div>
-      <div class="stat"><span class="big">8,3×</span><span class="unit">más rápido que el intérprete</span></div>
+      <div class="stat"><span class="big">Jugable</span><span class="unit">en el PC desde el C traducido</span></div>
       <ul>
-        <li>Llega a la partida: diapasón, notas y banda.</li>
-        <li>VPK recompilado listo para la Vita.</li>
-        <li class="next">Abierto: el dibujo se para hacia el cuadro 4700.</li>
+        <li>En la Vita arranca a 4-7 FPS; falta parte de la imagen.</li>
+        <li>Mando de la Vita como uno de Xbox 360.</li>
+        <li class="next">Siguiente: la imagen completa en la consola.</li>
       </ul>
     </article>
 
     <article class="card">
       <div class="top">
-        <div><div class="name">PURE</div><div class="route"><b>PC</b> x86 → C → ARM · recompilación</div></div>
-        <span class="pill s-wait">Esperando prueba</span>
+        <div><div class="name">Tomb Raider: Legend</div><span class="tag pc">Recompilación de PC</span></div>
+        <span class="pill s-dev">En desarrollo</span>
       </div>
-      <div class="stat"><span class="big">11-15</span><span class="unit">FPS en carrera</span></div>
+      <div class="stat"><span class="big">10.396</span><span class="unit">funciones traducidas a C</span></div>
       <ul>
-        <li>La carrera corre, con el piloto animado.</li>
-        <li>Eboot 78: arregla la pista blanca (luz HDR).</li>
-        <li class="next">El límite es la GPU; faltan los trucos.</li>
+        <li>Empezó el 15/11 y ya compila entero en el PC.</li>
+        <li>Aprovecha lo aprendido en Underworld.</li>
+        <li class="next">Siguiente: menú en el PC y primer eboot para medir FPS.</li>
       </ul>
     </article>
 
     <article class="card">
       <div class="top">
-        <div><div class="name">MX vs. ATV Reflex</div><div class="route"><b>PC</b> x86 → C → ARM · recompilación</div></div>
-        <span class="pill s-wait">Esperando prueba</span>
+        <div><div class="name">Euro Truck Simulator</div><span class="tag pc">Recompilación de PC</span></div>
+        <span class="pill s-dev">En desarrollo</span>
+      </div>
+      <div class="stat"><span class="big">Menú</span><span class="unit">ya llega en la Vita</span></div>
+      <ul>
+        <li>Recompilador nuevo, hecho desde cero para este juego.</li>
+        <li>Falta arreglar el camión del menú (geometría y luces).</li>
+        <li class="next">Siguiente: entrar en la partida.</li>
+      </ul>
+    </article>
+  </section>
+
+  <h2>En pausa</h2>
+  <section class="grid small" aria-label="Proyectos en pausa">
+
+    <article class="card paused">
+      <div class="top">
+        <div><div class="name">MX vs. ATV Reflex</div><span class="tag pc">Recompilación de PC</span></div>
+        <span class="pill s-pause">En pausa</span>
       </div>
       <div class="stat"><span class="big">Menús 3D</span><span class="unit">ya en la Vita</span></div>
       <ul>
         <li>Se juega en el PC; en la Vita llega al menú «My Ride».</li>
-        <li>Eboot 24: shaders reescritos para la moto y el piloto.</li>
-        <li class="next">Siguiente: que carguen moto, piloto y carrera.</li>
+        <li class="next">Pendiente: shaders de la moto y el piloto.</li>
+      </ul>
+    </article>
+
+    <article class="card paused">
+      <div class="top">
+        <div><div class="name">PURE</div><span class="tag pc">Recompilación de PC</span></div>
+        <span class="pill s-pause">En pausa</span>
+      </div>
+      <div class="stat"><span class="big">11-15</span><span class="unit">FPS en carrera</span></div>
+      <ul>
+        <li>La carrera corre, con el piloto animado.</li>
+        <li class="next">El límite es la GPU; faltan los trucos.</li>
+      </ul>
+    </article>
+
+    <article class="card paused">
+      <div class="top">
+        <div><div class="name">Guitar Hero III</div><span class="tag ps2">Recompilación de PS2</span></div>
+        <span class="pill s-pause">En pausa</span>
+      </div>
+      <div class="stat"><span class="big">8,3×</span><span class="unit">más rápido que el intérprete</span></div>
+      <ul>
+        <li>Llega a la partida: diapasón, notas y banda.</li>
+        <li class="next">Pendiente: el dibujo se para hacia el cuadro 4700.</li>
+      </ul>
+    </article>
+
+    <article class="card paused">
+      <div class="top">
+        <div><div class="name">Tomb Raider: Underworld</div><span class="tag pc">Recompilación de PC</span></div>
+        <span class="pill s-pause">En pausa</span>
+      </div>
+      <div class="stat"><span class="big">121</span><span class="unit">eboots probados en la consola</span></div>
+      <ul>
+        <li>Menús a 21-30 FPS, pero los niveles van a 2-3 FPS.</li>
+        <li class="next">Lo aprendido se usa en Tomb Raider: Legend.</li>
       </ul>
     </article>
   </section>
