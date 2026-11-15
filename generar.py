@@ -19,8 +19,8 @@ UI = {
         "eyebrow": "Devblog · actualizado el {fecha}",
         "h1": "Ports a PS Vita: dónde va cada proyecto",
         "desc": "Estado de los ports y recompilaciones de juegos a PS Vita de CHUTA7X.",
-        "estados": {"vita": "En la Vita", "publicado": "Publicado", "desarrollo": "En desarrollo", "pausa": "En pausa"},
-        "leyenda": {"vita": "Corre en la Vita", "publicado": "Publicado", "desarrollo": "En desarrollo", "pausa": "En pausa"},
+        "estados": {"vita": "Corriendo en Vita · no público", "publicado": "Publicado", "desarrollo": "En desarrollo", "pausa": "En pausa"},
+        "leyenda": {"vita": "Corriendo en Vita (no público)", "publicado": "Publicado", "desarrollo": "En desarrollo", "pausa": "En pausa"},
         "origen": {"android": "Port directo de Android", "pc": "Recompilación de PC", "ps2": "Recompilación de PS2",
                    "fuente": "Port de PC · código KisakCOD"},
         "secciones": {"desarrollo": "En desarrollo", "pausa": "En pausa"},
@@ -37,8 +37,8 @@ UI = {
         "eyebrow": "Devblog · updated {fecha}",
         "h1": "PS Vita ports: where each project stands",
         "desc": "Status of CHUTA7X's game ports and recompilations for PS Vita.",
-        "estados": {"vita": "On Vita", "publicado": "Released", "desarrollo": "In development", "pausa": "On hold"},
-        "leyenda": {"vita": "Runs on Vita", "publicado": "Released", "desarrollo": "In development", "pausa": "On hold"},
+        "estados": {"vita": "Running on Vita · not public", "publicado": "Released", "desarrollo": "In development", "pausa": "On hold"},
+        "leyenda": {"vita": "Running on Vita (not public)", "publicado": "Released", "desarrollo": "In development", "pausa": "On hold"},
         "origen": {"android": "Direct Android port", "pc": "PC recompilation", "ps2": "PS2 recompilation",
                    "fuente": "PC port · KisakCOD source"},
         "secciones": {"desarrollo": "In development", "pausa": "On hold"},
@@ -55,8 +55,8 @@ UI = {
         "eyebrow": "Devblog · atualizado em {fecha}",
         "h1": "Ports para PS Vita: em que pé está cada projeto",
         "desc": "Status dos ports e recompilações de jogos para PS Vita de CHUTA7X.",
-        "estados": {"vita": "No Vita", "publicado": "Publicado", "desarrollo": "Em desenvolvimento", "pausa": "Em pausa"},
-        "leyenda": {"vita": "Roda no Vita", "publicado": "Publicado", "desarrollo": "Em desenvolvimento", "pausa": "Em pausa"},
+        "estados": {"vita": "Rodando no Vita · não público", "publicado": "Publicado", "desarrollo": "Em desenvolvimento", "pausa": "Em pausa"},
+        "leyenda": {"vita": "Rodando no Vita (não público)", "publicado": "Publicado", "desarrollo": "Em desenvolvimento", "pausa": "Em pausa"},
         "origen": {"android": "Port direto de Android", "pc": "Recompilação de PC", "ps2": "Recompilação de PS2",
                    "fuente": "Port de PC · código KisakCOD"},
         "secciones": {"desarrollo": "Em desenvolvimento", "pausa": "Em pausa"},
@@ -113,8 +113,10 @@ def tarjeta(p, lang, ui, pos):
     num = f'<div class="pos">{pos:02d}</div>' if principal else ""
     partes.append(f'    <div>{num}<div class="name">{e(t(p["nombre"], lang))}</div>'
                   f'<span class="tag {CLASE_ORIGEN[p["origen"]]}">{e(ui["origen"][p["origen"]])}</span></div>')
-    partes.append(f'    <span class="pill {CLASE_ESTADO[p["estado"]]}">{e(ui["estados"][p["estado"]])}</span>')
+    partes.append(f'    <span class="pill {CLASE_ESTADO[p["estado"]]}">{e(ui["estados"][p["estado"]]).replace(" · ", "<br>")}</span>')
     partes.append('  </div>')
+    if "nota" in p:
+        partes.append(f'  <div class="nota">{e(t(p["nota"], lang))}</div>')
     partes.append(f'  <div class="stat"><span class="big">{e(t(p["grande"], lang))}</span>'
                   f'<span class="unit">{e(t(p["unidad"], lang))}</span></div>')
     puntos = "".join(f"<li>{e(x)}</li>" for x in p["puntos"][lang])
