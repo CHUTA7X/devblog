@@ -1,10 +1,239 @@
 {
   "actualizado": {
-    "es": "15 de noviembre de 2026",
-    "en": "November 15, 2026",
-    "pt": "15 de novembro de 2026"
+    "es": "8 de diciembre de 2026",
+    "en": "December 8, 2026",
+    "pt": "8 de dezembro de 2026"
   },
   "proyectos": [
+    {
+      "seccion": "switch",
+      "nombre": "Real Racing 3 v14.0.1",
+      "origen": "android",
+      "estado": "switch",
+      "fase": 4,
+      "grande": "45",
+      "unidad": {
+        "es": "FPS en la Switch",
+        "en": "FPS on Switch",
+        "pt": "FPS no Switch"
+      },
+      "nota": {
+        "es": "Prioridad n.º 1 · posible lanzamiento antes de Navidad",
+        "en": "Top priority · possible release before Christmas",
+        "pt": "Prioridade n.º 1 · possível lançamento antes do Natal"
+      },
+      "puntos": {
+        "es": [
+          "La misma versión 14.0.1 del port de la Vita, en arm64.",
+          "Probado en una Switch real, no en emulador."
+        ],
+        "en": [
+          "The same 14.0.1 version as the Vita port, on arm64.",
+          "Tested on real Switch hardware, not an emulator."
+        ],
+        "pt": [
+          "A mesma versão 14.0.1 do port do Vita, em arm64.",
+          "Testado em um Switch real, não em emulador."
+        ]
+      },
+      "siguiente": {
+        "es": "Siguiente: terminar de pulirlo para lanzarlo.",
+        "en": "Next: finish polishing it for release.",
+        "pt": "Próximo: terminar de polir para lançar."
+      },
+      "fase_texto": {
+        "es": "Optimizando · prioridad",
+        "en": "Optimizing · priority",
+        "pt": "Otimizando · prioridade"
+      }
+    },
+    {
+      "seccion": "switch",
+      "nombre": "MX vs. ATV Reflex",
+      "origen": "pc",
+      "estado": "switch",
+      "fase": 4,
+      "grande": "20-40",
+      "unidad": {
+        "es": "FPS · en optimización",
+        "en": "FPS · being optimized",
+        "pt": "FPS · em otimização"
+      },
+      "puntos": {
+        "es": [
+          "Usa todo el código traducido para la Vita.",
+          "En la Vita no había potencia; en Switch sí corre."
+        ],
+        "en": [
+          "Reuses all the code translated for the Vita.",
+          "The Vita lacked the power; on Switch it runs."
+        ],
+        "pt": [
+          "Usa todo o código traduzido para o Vita.",
+          "No Vita faltava potência; no Switch roda."
+        ]
+      },
+      "siguiente": {
+        "es": "Siguiente: subir los FPS.",
+        "en": "Next: raise the FPS.",
+        "pt": "Próximo: aumentar os FPS."
+      },
+      "fase_texto": {
+        "es": "Optimizando",
+        "en": "Optimizing",
+        "pt": "Otimizando"
+      }
+    },
+    {
+      "seccion": "switch",
+      "nombre": "PURE",
+      "origen": "pc",
+      "estado": "switch",
+      "fase": 4,
+      "grande": "20-40",
+      "unidad": {
+        "es": "FPS · en optimización",
+        "en": "FPS · being optimized",
+        "pt": "FPS · em otimização"
+      },
+      "puntos": {
+        "es": [
+          "Usa todo el código traducido para la Vita.",
+          "En la Vita no había potencia; en Switch sí corre."
+        ],
+        "en": [
+          "Reuses all the code translated for the Vita.",
+          "The Vita lacked the power; on Switch it runs."
+        ],
+        "pt": [
+          "Usa todo o código traduzido para o Vita.",
+          "No Vita faltava potência; no Switch roda."
+        ]
+      },
+      "siguiente": {
+        "es": "Siguiente: subir los FPS.",
+        "en": "Next: raise the FPS.",
+        "pt": "Próximo: aumentar os FPS."
+      },
+      "fase_texto": {
+        "es": "Optimizando",
+        "en": "Optimizing",
+        "pt": "Otimizando"
+      }
+    },
+    {
+      "seccion": "switch",
+      "nombre": "Tomb Raider: Underworld",
+      "origen": "pc",
+      "estado": "switch",
+      "fase": 4,
+      "grande": "20-40",
+      "unidad": {
+        "es": "FPS · en optimización",
+        "en": "FPS · being optimized",
+        "pt": "FPS · em otimização"
+      },
+      "puntos": {
+        "es": [
+          "Usa todo el código traducido para la Vita.",
+          "En la Vita los niveles iban a 2-3 FPS; en Switch, a 20-40."
+        ],
+        "en": [
+          "Reuses all the code translated for the Vita.",
+          "On the Vita levels ran at 2-3 FPS; on Switch, at 20-40."
+        ],
+        "pt": [
+          "Usa todo o código traduzido para o Vita.",
+          "No Vita os níveis rodavam a 2-3 FPS; no Switch, a 20-40."
+        ]
+      },
+      "siguiente": {
+        "es": "Siguiente: subir los FPS.",
+        "en": "Next: raise the FPS.",
+        "pt": "Próximo: aumentar os FPS."
+      },
+      "fase_texto": {
+        "es": "Optimizando",
+        "en": "Optimizing",
+        "pt": "Otimizando"
+      }
+    },
+    {
+      "seccion": "switch",
+      "nombre": "Need for Speed ProStreet",
+      "origen": "pc",
+      "estado": "switch",
+      "fase": 4,
+      "grande": "20-40",
+      "unidad": {
+        "es": "FPS · en optimización",
+        "en": "FPS · being optimized",
+        "pt": "FPS · em otimização"
+      },
+      "puntos": {
+        "es": [
+          "Recompilación de la versión de PC."
+        ],
+        "en": [
+          "Recompiled from the PC version."
+        ],
+        "pt": [
+          "Recompilação da versão de PC."
+        ]
+      },
+      "siguiente": {
+        "es": "Siguiente: subir los FPS.",
+        "en": "Next: raise the FPS.",
+        "pt": "Próximo: aumentar os FPS."
+      },
+      "fase_texto": {
+        "es": "Optimizando",
+        "en": "Optimizing",
+        "pt": "Otimizando"
+      },
+      "credito": {
+        "es": "Basado en NFSProStreet_online de uvindusl (MIT)",
+        "en": "Based on uvindusl's NFSProStreet_online (MIT)",
+        "pt": "Baseado no NFSProStreet_online de uvindusl (MIT)"
+      }
+    },
+    {
+      "seccion": "switch",
+      "nombre": "Worms Ultimate Mayhem",
+      "origen": "pc",
+      "estado": "switch",
+      "fase": 4,
+      "grande": "20-40",
+      "unidad": {
+        "es": "FPS · en optimización",
+        "en": "FPS · being optimized",
+        "pt": "FPS · em otimização"
+      },
+      "puntos": {
+        "es": [
+          "Usa todo el código traducido para la Vita.",
+          "En la Vita no cabía; en Switch sí."
+        ],
+        "en": [
+          "Reuses all the code translated for the Vita.",
+          "It didn't fit on the Vita; on Switch it does."
+        ],
+        "pt": [
+          "Usa todo o código traduzido para o Vita.",
+          "No Vita não cabia; no Switch cabe."
+        ]
+      },
+      "siguiente": {
+        "es": "Siguiente: subir los FPS.",
+        "en": "Next: raise the FPS.",
+        "pt": "Próximo: aumentar os FPS."
+      },
+      "fase_texto": {
+        "es": "Optimizando",
+        "en": "Optimizing",
+        "pt": "Otimizando"
+      }
+    },
     {
       "seccion": "principal",
       "nombre": "Real Racing 3",
@@ -94,8 +323,8 @@
       "seccion": "principal",
       "nombre": "MX vs. ATV Unleashed",
       "origen": "pc",
-      "estado": "vita",
-      "fase": 4,
+      "estado": "publicado",
+      "fase": 5,
       "grande": "30",
       "unidad": {
         "es": "FPS en Supercross · 25-30 en Nacionales",
@@ -104,19 +333,19 @@
       },
       "puntos": {
         "es": [
+          "Beta 1.00 publicada el 17/11 en GitHub.",
           "Supercross completa a ~29,4 de media y sin tirones.",
-          "Todas las motos desbloqueadas.",
-          "Nacionales con todo el decorado, sin recortes."
+          "Todas las motos desbloqueadas."
         ],
         "en": [
+          "Beta 1.00 released on Nov 17 on GitHub.",
           "A full Supercross race averages ~29.4 with no stutter.",
-          "All bikes unlocked.",
-          "Nationals keep all the scenery, nothing cut."
+          "All bikes unlocked."
         ],
         "pt": [
+          "Beta 1.00 publicada em 17/11 no GitHub.",
           "Supercross completa a ~29,4 de média e sem travadas.",
-          "Todas as motos desbloqueadas.",
-          "Nacionais com todo o cenário, sem cortes."
+          "Todas as motos desbloqueadas."
         ]
       },
       "siguiente": {
@@ -125,9 +354,9 @@
         "pt": "Próximo: 30 FPS estáveis em todos os trechos."
       },
       "fase_texto": {
-        "es": "Optimizando",
-        "en": "Optimizing",
-        "pt": "Otimizando"
+        "es": "Publicado · beta 1.00",
+        "en": "Released · beta 1.00",
+        "pt": "Publicado · beta 1.00"
       }
     },
     {
@@ -168,46 +397,6 @@
         "es": "Puliendo",
         "en": "Polishing",
         "pt": "Polindo"
-      }
-    },
-    {
-      "seccion": "principal",
-      "nombre": "Colin McRae Rally 2.0",
-      "origen": "pc",
-      "estado": "vita",
-      "fase": 4,
-      "grande": "28-43",
-      "unidad": {
-        "es": "FPS en carrera según el tramo (empezó en 7)",
-        "en": "FPS in races depending on the stage (started at 7)",
-        "pt": "FPS na corrida conforme o trecho (começou em 7)"
-      },
-      "puntos": {
-        "es": [
-          "Corre con imagen y música; los vídeos ya empiezan a abrirse.",
-          "De 654 a ~174 envíos a la GPU por cuadro juntando objetos.",
-          "Eboot 26: los vértices ya no se copian en cada cuadro."
-        ],
-        "en": [
-          "Runs with graphics and music; videos are starting to open.",
-          "From 654 down to ~174 GPU submissions per frame by batching objects.",
-          "Eboot 26: vertices are no longer copied every frame."
-        ],
-        "pt": [
-          "Roda com imagem e música; os vídeos já começam a abrir.",
-          "De 654 para ~174 envios à GPU por quadro juntando objetos.",
-          "Eboot 26: os vértices não são mais copiados a cada quadro."
-        ]
-      },
-      "siguiente": {
-        "es": "Siguiente: medirlo en la Vita y completar los mandos.",
-        "en": "Next: measure it on the Vita and finish the controls.",
-        "pt": "Próximo: medir no Vita e completar os controles."
-      },
-      "fase_texto": {
-        "es": "Optimizando",
-        "en": "Optimizing",
-        "pt": "Otimizando"
       }
     },
     {
@@ -289,41 +478,6 @@
     },
     {
       "seccion": "desarrollo",
-      "nombre": "Worms Ultimate Mayhem",
-      "origen": "pc",
-      "estado": "desarrollo",
-      "grande": {
-        "es": "Jugable",
-        "en": "Playable",
-        "pt": "Jogável"
-      },
-      "unidad": {
-        "es": "en el PC desde el C traducido",
-        "en": "on PC from the translated C code",
-        "pt": "no PC a partir do C traduzido"
-      },
-      "puntos": {
-        "es": [
-          "En la Vita arranca a 4-7 FPS; falta parte de la imagen.",
-          "Mando de la Vita como uno de Xbox 360."
-        ],
-        "en": [
-          "On the Vita it boots at 4-7 FPS; part of the image is missing.",
-          "Vita controls mapped as an Xbox 360 pad."
-        ],
-        "pt": [
-          "No Vita inicia a 4-7 FPS; falta parte da imagem.",
-          "Controles do Vita como um de Xbox 360."
-        ]
-      },
-      "siguiente": {
-        "es": "Siguiente: la imagen completa en la consola.",
-        "en": "Next: the full image on the console.",
-        "pt": "Próximo: a imagem completa no console."
-      }
-    },
-    {
-      "seccion": "desarrollo",
       "nombre": "Tomb Raider: Legend",
       "origen": "pc",
       "estado": "desarrollo",
@@ -394,66 +548,6 @@
     },
     {
       "seccion": "pausa",
-      "nombre": "MX vs. ATV Reflex",
-      "origen": "pc",
-      "estado": "pausa",
-      "grande": {
-        "es": "Menús 3D",
-        "en": "3D menus",
-        "pt": "Menus 3D"
-      },
-      "unidad": {
-        "es": "ya en la Vita",
-        "en": "already on the Vita",
-        "pt": "já no Vita"
-      },
-      "puntos": {
-        "es": [
-          "Se juega en el PC; en la Vita llega al menú «My Ride»."
-        ],
-        "en": [
-          "Playable on PC; on the Vita it reaches the “My Ride” menu."
-        ],
-        "pt": [
-          "Jogável no PC; no Vita chega ao menu “My Ride”."
-        ]
-      },
-      "siguiente": {
-        "es": "Pendiente: shaders de la moto y el piloto.",
-        "en": "Pending: bike and rider shaders.",
-        "pt": "Pendente: shaders da moto e do piloto."
-      }
-    },
-    {
-      "seccion": "pausa",
-      "nombre": "PURE",
-      "origen": "pc",
-      "estado": "pausa",
-      "grande": "11-15",
-      "unidad": {
-        "es": "FPS en carrera",
-        "en": "FPS in races",
-        "pt": "FPS na corrida"
-      },
-      "puntos": {
-        "es": [
-          "La carrera corre, con el piloto animado."
-        ],
-        "en": [
-          "Races run, with the rider animated."
-        ],
-        "pt": [
-          "A corrida roda, com o piloto animado."
-        ]
-      },
-      "siguiente": {
-        "es": "El límite es la GPU; faltan los trucos.",
-        "en": "The GPU is the limit; tricks are still missing.",
-        "pt": "O limite é a GPU; faltam as manobras."
-      }
-    },
-    {
-      "seccion": "pausa",
       "nombre": "Guitar Hero III",
       "origen": "ps2",
       "estado": "pausa",
@@ -485,10 +579,130 @@
       }
     },
     {
-      "seccion": "pausa",
+      "seccion": "cancelado",
+      "nombre": "Colin McRae Rally 2.0",
+      "origen": "pc",
+      "estado": "cancelado",
+      "grande": "28-43",
+      "unidad": {
+        "es": "FPS en carrera según el tramo (empezó en 7)",
+        "en": "FPS in races depending on the stage (started at 7)",
+        "pt": "FPS na corrida conforme o trecho (começou em 7)"
+      },
+      "puntos": {
+        "es": [
+          "Corre con imagen y música; los vídeos ya empiezan a abrirse."
+        ],
+        "en": [
+          "Runs with graphics and music; videos are starting to open."
+        ],
+        "pt": [
+          "Roda com imagem e música; os vídeos já começam a abrir."
+        ]
+      },
+      "motivo": {
+        "es": "Ya existe otro port de este juego para la Vita.",
+        "en": "Another port of this game for the Vita already exists.",
+        "pt": "Já existe outro port deste jogo para o Vita."
+      }
+    },
+    {
+      "seccion": "cancelado",
+      "nombre": "Worms Ultimate Mayhem",
+      "origen": "pc",
+      "estado": "cancelado",
+      "grande": {
+        "es": "Jugable",
+        "en": "Playable",
+        "pt": "Jogável"
+      },
+      "unidad": {
+        "es": "en el PC desde el C traducido",
+        "en": "on PC from the translated C code",
+        "pt": "no PC a partir do C traduzido"
+      },
+      "puntos": {
+        "es": [
+          "En la Vita arranca a 4-7 FPS; falta parte de la imagen."
+        ],
+        "en": [
+          "On the Vita it boots at 4-7 FPS; part of the image is missing."
+        ],
+        "pt": [
+          "No Vita inicia a 4-7 FPS; falta parte da imagem."
+        ]
+      },
+      "motivo": {
+        "es": "No cabe en la Vita. Sigue en Switch.",
+        "en": "It doesn't fit on the Vita. It continues on Switch.",
+        "pt": "Não cabe no Vita. Continua no Switch."
+      }
+    },
+    {
+      "seccion": "cancelado",
+      "nombre": "MX vs. ATV Reflex",
+      "origen": "pc",
+      "estado": "cancelado",
+      "grande": {
+        "es": "Menús 3D",
+        "en": "3D menus",
+        "pt": "Menus 3D"
+      },
+      "unidad": {
+        "es": "ya en la Vita",
+        "en": "already on the Vita",
+        "pt": "já no Vita"
+      },
+      "puntos": {
+        "es": [
+          "Se juega en el PC; en la Vita llega al menú «My Ride»."
+        ],
+        "en": [
+          "Playable on PC; on the Vita it reaches the “My Ride” menu."
+        ],
+        "pt": [
+          "Jogável no PC; no Vita chega ao menu “My Ride”."
+        ]
+      },
+      "motivo": {
+        "es": "La GPU, la CPU y la RAM de la Vita no alcanzan. Sigue en Switch.",
+        "en": "The Vita's GPU, CPU and RAM aren't enough. It continues on Switch.",
+        "pt": "A GPU, a CPU e a RAM do Vita não são suficientes. Continua no Switch."
+      }
+    },
+    {
+      "seccion": "cancelado",
+      "nombre": "PURE",
+      "origen": "pc",
+      "estado": "cancelado",
+      "grande": "11-15",
+      "unidad": {
+        "es": "FPS en carrera",
+        "en": "FPS in races",
+        "pt": "FPS na corrida"
+      },
+      "puntos": {
+        "es": [
+          "La carrera corre, con el piloto animado."
+        ],
+        "en": [
+          "Races run, with the rider animated."
+        ],
+        "pt": [
+          "A corrida roda, com o piloto animado."
+        ]
+      },
+      "motivo": {
+        "es": "La GPU, la CPU y la RAM de la Vita no alcanzan. Sigue en Switch.",
+        "en": "The Vita's GPU, CPU and RAM aren't enough. It continues on Switch.",
+        "pt": "A GPU, a CPU e a RAM do Vita não são suficientes. Continua no Switch."
+      }
+    },
+    {
+      "seccion": "cancelado",
       "nombre": "Tomb Raider: Underworld",
       "origen": "pc",
-      "estado": "pausa",
+      "estado": "cancelado",
       "grande": "121",
       "unidad": {
         "es": "eboots probados en la consola",
@@ -506,10 +720,10 @@
           "Menus a 21-30 FPS, mas os níveis rodam a 2-3 FPS."
         ]
       },
-      "siguiente": {
-        "es": "Lo aprendido se usa en Tomb Raider: Legend.",
-        "en": "What we learned goes into Tomb Raider: Legend.",
-        "pt": "O aprendizado vai para o Tomb Raider: Legend."
+      "motivo": {
+        "es": "La GPU, la CPU y la RAM de la Vita no alcanzan. Sigue en Switch.",
+        "en": "The Vita's GPU, CPU and RAM aren't enough. It continues on Switch.",
+        "pt": "A GPU, a CPU e a RAM do Vita não são suficientes. Continua no Switch."
       }
     }
   ]

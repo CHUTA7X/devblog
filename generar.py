@@ -15,15 +15,17 @@ IDIOMAS = {"es": "", "en": "en/", "pt": "pt/"}  # código -> carpeta
 
 UI = {
     "es": {
-        "titulo": "Ports a PS Vita",
+        "titulo": "Ports a PS Vita y Switch",
         "eyebrow": "Devblog · actualizado el {fecha}",
-        "h1": "Ports a PS Vita: dónde va cada proyecto",
-        "desc": "Estado de los ports y recompilaciones de juegos a PS Vita de CHUTA7X.",
-        "estados": {"vita": "Corriendo en Vita · no público", "publicado": "Publicado", "desarrollo": "En desarrollo", "pausa": "En pausa"},
-        "leyenda": {"vita": "Corriendo en Vita (no público)", "publicado": "Publicado", "desarrollo": "En desarrollo", "pausa": "En pausa"},
+        "h1": "Ports a PS Vita y Nintendo Switch: dónde va cada proyecto",
+        "desc": "Estado de los ports y recompilaciones de juegos a PS Vita y Nintendo Switch de CHUTA7X.",
+        "estados": {"vita": "Corriendo en Vita · no público", "publicado": "Publicado", "desarrollo": "En desarrollo", "pausa": "En pausa",
+                    "switch": "Corriendo en Switch · no público", "cancelado": "Cancelado"},
+        "leyenda": {"vita": "Corriendo en Vita (no público)", "switch": "Corriendo en Switch (no público)", "publicado": "Publicado", "desarrollo": "En desarrollo", "pausa": "En pausa", "cancelado": "Cancelado"},
         "origen": {"android": "Port directo de Android", "pc": "Recompilación de PC", "ps2": "Recompilación de PS2",
                    "fuente": "Port de PC · código KisakCOD"},
-        "secciones": {"desarrollo": "En desarrollo", "pausa": "En pausa"},
+        "secciones": {"switch": "Nintendo Switch", "principal": "PS Vita", "desarrollo": "En desarrollo", "pausa": "En pausa", "cancelado": "Cancelados"},
+        "sello": "Cancelado",
         "fase": "Fase",
         "fases": "Fases: análisis · arranca · jugable · optimizando · publicado",
         "fisicas": "Pruebas en consolas físicas, no en emulador",
@@ -33,15 +35,17 @@ UI = {
         "logo": "Logo de CHUTA7X: una PS Vita con alas",
     },
     "en": {
-        "titulo": "PS Vita Ports",
+        "titulo": "PS Vita & Switch Ports",
         "eyebrow": "Devblog · updated {fecha}",
-        "h1": "PS Vita ports: where each project stands",
-        "desc": "Status of CHUTA7X's game ports and recompilations for PS Vita.",
-        "estados": {"vita": "Running on Vita · not public", "publicado": "Released", "desarrollo": "In development", "pausa": "On hold"},
-        "leyenda": {"vita": "Running on Vita (not public)", "publicado": "Released", "desarrollo": "In development", "pausa": "On hold"},
+        "h1": "PS Vita & Nintendo Switch ports: where each project stands",
+        "desc": "Status of CHUTA7X's game ports and recompilations for PS Vita and Nintendo Switch.",
+        "estados": {"vita": "Running on Vita · not public", "publicado": "Released", "desarrollo": "In development", "pausa": "On hold",
+                    "switch": "Running on Switch · not public", "cancelado": "Cancelled"},
+        "leyenda": {"vita": "Running on Vita (not public)", "switch": "Running on Switch (not public)", "publicado": "Released", "desarrollo": "In development", "pausa": "On hold", "cancelado": "Cancelled"},
         "origen": {"android": "Direct Android port", "pc": "PC recompilation", "ps2": "PS2 recompilation",
                    "fuente": "PC port · KisakCOD source"},
-        "secciones": {"desarrollo": "In development", "pausa": "On hold"},
+        "secciones": {"switch": "Nintendo Switch", "principal": "PS Vita", "desarrollo": "In development", "pausa": "On hold", "cancelado": "Cancelled"},
+        "sello": "Cancelled",
         "fase": "Stage",
         "fases": "Stages: analysis · boots · playable · optimizing · released",
         "fisicas": "Tested on real consoles, not on an emulator",
@@ -51,15 +55,17 @@ UI = {
         "logo": "CHUTA7X logo: a PS Vita with wings",
     },
     "pt": {
-        "titulo": "Ports para PS Vita",
+        "titulo": "Ports para PS Vita e Switch",
         "eyebrow": "Devblog · atualizado em {fecha}",
-        "h1": "Ports para PS Vita: em que pé está cada projeto",
-        "desc": "Status dos ports e recompilações de jogos para PS Vita de CHUTA7X.",
-        "estados": {"vita": "Rodando no Vita · não público", "publicado": "Publicado", "desarrollo": "Em desenvolvimento", "pausa": "Em pausa"},
-        "leyenda": {"vita": "Rodando no Vita (não público)", "publicado": "Publicado", "desarrollo": "Em desenvolvimento", "pausa": "Em pausa"},
+        "h1": "Ports para PS Vita e Nintendo Switch: em que pé está cada projeto",
+        "desc": "Status dos ports e recompilações de jogos para PS Vita e Nintendo Switch de CHUTA7X.",
+        "estados": {"vita": "Rodando no Vita · não público", "publicado": "Publicado", "desarrollo": "Em desenvolvimento", "pausa": "Em pausa",
+                    "switch": "Rodando no Switch · não público", "cancelado": "Cancelado"},
+        "leyenda": {"vita": "Rodando no Vita (não público)", "switch": "Rodando no Switch (não público)", "publicado": "Publicado", "desarrollo": "Em desenvolvimento", "pausa": "Em pausa", "cancelado": "Cancelado"},
         "origen": {"android": "Port direto de Android", "pc": "Recompilação de PC", "ps2": "Recompilação de PS2",
                    "fuente": "Port de PC · código KisakCOD"},
-        "secciones": {"desarrollo": "Em desenvolvimento", "pausa": "Em pausa"},
+        "secciones": {"switch": "Nintendo Switch", "principal": "PS Vita", "desarrollo": "Em desenvolvimento", "pausa": "Em pausa", "cancelado": "Cancelados"},
+        "sello": "Cancelado",
         "fase": "Fase",
         "fases": "Fases: análise · inicia · jogável · otimizando · publicado",
         "fisicas": "Testado em consoles reais, não em emulador",
@@ -70,7 +76,7 @@ UI = {
     },
 }
 
-CLASE_ESTADO = {"vita": "s-ok", "publicado": "s-pub", "desarrollo": "s-dev", "pausa": "s-pause"}
+CLASE_ESTADO = {"vita": "s-ok", "switch": "s-sw", "publicado": "s-pub", "desarrollo": "s-dev", "pausa": "s-pause", "cancelado": "s-cancel"}
 CLASE_ORIGEN = {"android": "and", "pc": "pc", "ps2": "ps2", "fuente": "src"}
 
 # Iconos sencillos (24x24, color del texto)
@@ -105,22 +111,27 @@ def icono(nombre):
 
 
 def tarjeta(p, lang, ui, pos):
-    principal = p["seccion"] == "principal"
+    principal = p["seccion"] in ("principal", "switch")
     partes = []
-    clase = "card paused" if p["estado"] == "pausa" else "card"
+    clase = {"pausa": "card paused", "cancelado": "card cancel"}.get(p["estado"], "card")
     partes.append(f'<article class="{clase}">')
+    if p["estado"] == "cancelado":
+        partes.append(f'  <div class="sello" aria-hidden="true"><span>{e(ui["sello"])}</span></div>')
     partes.append('  <div class="top">')
     num = f'<div class="pos">{pos:02d}</div>' if principal else ""
     partes.append(f'    <div>{num}<div class="name">{e(t(p["nombre"], lang))}</div>'
                   f'<span class="tag {CLASE_ORIGEN[p["origen"]]}">{e(ui["origen"][p["origen"]])}</span></div>')
-    partes.append(f'    <span class="pill {CLASE_ESTADO[p["estado"]]}">{e(ui["estados"][p["estado"]]).replace(" · ", "<br>")}</span>')
+    partes.append(f'    <span class="pill {CLASE_ESTADO[p["estado"]]}">{e(ui["estados"][p["estado"]]).replace(" · ", " <br>")}</span>')
     partes.append('  </div>')
+    if "motivo" in p:
+        partes.append(f'  <div class="motivo"><b>{e(ui["sello"])}:</b> {e(t(p["motivo"], lang))}</div>')
     if "nota" in p:
         partes.append(f'  <div class="nota">{e(t(p["nota"], lang))}</div>')
     partes.append(f'  <div class="stat"><span class="big">{e(t(p["grande"], lang))}</span>'
                   f'<span class="unit">{e(t(p["unidad"], lang))}</span></div>')
     puntos = "".join(f"<li>{e(x)}</li>" for x in p["puntos"][lang])
-    puntos += f'<li class="next">{e(t(p["siguiente"], lang))}</li>'
+    if "siguiente" in p:
+        puntos += f'<li class="next">{e(t(p["siguiente"], lang))}</li>'
     partes.append(f"  <ul>{puntos}</ul>")
     if principal:
         pub = " pub" if p["estado"] == "publicado" else ""
@@ -154,14 +165,14 @@ def pagina(datos, lang):
     )
 
     secciones = []
-    principales = [p for p in datos["proyectos"] if p["seccion"] == "principal"]
-    secciones.append('<section class="grid" aria-label="' + e(ui["titulo"]) + '">\n'
-                     + "\n".join(tarjeta(p, lang, ui, i + 1) for i, p in enumerate(principales)) + "\n</section>")
-    for clave in ("desarrollo", "pausa"):
+    for clave in ("switch", "principal", "desarrollo", "pausa", "cancelado"):
         grupo = [p for p in datos["proyectos"] if p["seccion"] == clave]
-        if grupo:
-            secciones.append(f'<h2>{e(ui["secciones"][clave])}</h2>\n<section class="grid small" aria-label="{e(ui["secciones"][clave])}">\n'
-                             + "\n".join(tarjeta(p, lang, ui, 0) for p in grupo) + "\n</section>")
+        if not grupo:
+            continue
+        grande = clave in ("switch", "principal")
+        clase = "grid" if grande else "grid small"
+        secciones.append(f'<h2 id="{clave}">{e(ui["secciones"][clave])}</h2>\n<section class="{clase}" aria-label="{e(ui["secciones"][clave])}">\n'
+                         + "\n".join(tarjeta(p, lang, ui, i + 1 if grande else 0) for i, p in enumerate(grupo)) + "\n</section>")
 
     return f"""<!doctype html>
 <html lang="{lang}">
